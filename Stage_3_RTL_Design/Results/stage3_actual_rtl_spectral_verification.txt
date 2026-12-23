@@ -1,0 +1,20 @@
+STAGE 3 - ACTUAL RTL SPECTRAL VERIFICATION
+
+Sampling Frequency: 360 Hz
+Filter Taps: 81
+Passband: 1-40 Hz
+Stopband: 50-179 Hz
+
+Passband Ripple: 0.4205 dB
+Stopband Attenuation: 45.7093 dB
+
+Worst Stopband Frequency: 136 Hz
+
+Passband Requirement (<= 0.5 dB): PASS
+Stopband Requirement (>= 40 dB): PASS
+
+Total Frequency Points: 179
+Output Samples per Frequency: 3600
+Missing Values: 0
+
+OVERALL RESULT: PASS

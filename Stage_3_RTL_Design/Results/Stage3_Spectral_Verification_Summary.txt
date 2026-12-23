@@ -1,0 +1,29 @@
+STAGE 3 - RTL SPECTRAL VERIFICATION SUMMARY
+
+Design:
+81-tap folded approximate FIR
+41 symmetric coefficient entries
+Signed 12-bit input/output
+
+Tone Sweep Metrics:
+Passband Ripple: 1.664 dB
+Stopband Attenuation: 21.210 dB
+
+Impulse Response Verification:
+RTL Samples: 120
+RTL Peak Index: 40
+RTL Peak Value: 62
+Theoretical vs RTL Correlation: 0.99969
+Normalized RMSE: 0.597 percent
+
+Result Files:
+stage3_tone_time.png
+stage3_tone_spectrum.png
+stage3_tone_gain.png
+stage3_impulse_response.png
+rtl_impulse_out.txt
+stage3_spectral_metrics.txt
+
+Note:
+Spectral metrics are preliminary RTL measurements.
+Final compliance requires checking against design target specifications.

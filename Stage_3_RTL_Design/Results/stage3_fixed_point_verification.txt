@@ -1,0 +1,8 @@
+Stage 3 Fixed-Point Approximation Verification
+Input Samples: 32768
+RTL vs Model RMSE: 0.000000
+Exact Reference RMS: 245.132005
+Approximate Model RMS: 244.568996
+Approximation Error RMS: 1.866174
+Approximation SNR (dB): 42.368958
+Correlation: 0.999974
