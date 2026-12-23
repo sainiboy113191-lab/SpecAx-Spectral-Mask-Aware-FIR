@@ -264,3 +264,10 @@ SpecAx\_GitHub/
 
 └── Stage\_3\_RTL\_Design/
 
+## Performance Graphs
+
+### Stage 2 – Stopband Comparison
+![Stage 2 Stopband Comparison](images/stage2_stopband_comparison.png)
+
+### Stage 3 – Actual RTL Frequency Response
+![Stage 3 RTL Frequency Response](images/stage3_actual_rtl_frequency_response.png)
